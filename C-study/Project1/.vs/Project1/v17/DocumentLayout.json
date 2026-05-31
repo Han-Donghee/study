@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\Project1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B416D91-C5F5-4C49-8188-101D88886B12}|Project1\\Project1.vcxproj|E:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\Project1\\Project1\\linkage1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B416D91-C5F5-4C49-8188-101D88886B12}|Project1\\Project1.vcxproj|solutionrelative:Project1\\linkage1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B416D91-C5F5-4C49-8188-101D88886B12}|Project1\\Project1.vcxproj|E:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\Project1\\Project1\\linkage2.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B416D91-C5F5-4C49-8188-101D88886B12}|Project1\\Project1.vcxproj|solutionrelative:Project1\\linkage2.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "linkage2.c",
+              "DocumentMoniker": "E:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\Project1\\Project1\\linkage2.c",
+              "RelativeDocumentMoniker": "Project1\\linkage2.c",
+              "ToolTip": "E:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\Project1\\Project1\\linkage2.c",
+              "RelativeToolTip": "Project1\\linkage2.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-09-16T07:30:57.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "linkage1.c",
+              "DocumentMoniker": "E:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\Project1\\Project1\\linkage1.c",
+              "RelativeDocumentMoniker": "Project1\\linkage1.c",
+              "ToolTip": "E:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\Project1\\Project1\\linkage1.c",
+              "RelativeToolTip": "Project1\\linkage1.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-09-16T07:28:57.36Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+﻿  midtermstudy_1.c
+D:\대학교\1학년\컴소과\C언어\중간고사 연습장\midtermstudy_1\midtermstudy_1\midtermstudy_1.c(8,42): warning C4474: 'printf' : 서식 문자열에 전달된 인수가 너무 많습니다.
+      D:\대학교\1학년\컴소과\C언어\중간고사 연습장\midtermstudy_1\midtermstudy_1\midtermstudy_1.c(8,42):
+      자리 표시자 및 해당 매개 변수에는 variadic 인수가 0개 필요하지만 1개가 제공되었습니다.
+  
+D:\대학교\1학년\컴소과\C언어\중간고사 연습장\midtermstudy_1\midtermstudy_1\midtermstudy_1.c(9,42): warning C4474: 'printf' : 서식 문자열에 전달된 인수가 너무 많습니다.
+      D:\대학교\1학년\컴소과\C언어\중간고사 연습장\midtermstudy_1\midtermstudy_1\midtermstudy_1.c(9,42):
+      자리 표시자 및 해당 매개 변수에는 variadic 인수가 0개 필요하지만 1개가 제공되었습니다.
+  
+  midtermstudy_1.cpp
+x64\Debug\midtermstudy_1.obj : warning LNK4042: 개체가 두 번 이상 지정되었습니다. 나머지는 무시됩니다.
+  midtermstudy_1.vcxproj -> D:\대학교\1학년\컴소과\C언어\중간고사 연습장\midtermstudy_1\x64\Debug\midtermstudy_1.exe

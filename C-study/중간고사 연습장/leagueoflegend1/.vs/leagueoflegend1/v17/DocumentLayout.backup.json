@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\\uC911\uAC04\uACE0\uC0AC \uC5F0\uC2B5\uC7A5\\leagueoflegend1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7353C1E9-3FBE-4F74-99BA-C68F2E49AC26}|leagueoflegend1\\leagueoflegend1.vcxproj|D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\\uC911\uAC04\uACE0\uC0AC \uC5F0\uC2B5\uC7A5\\leagueoflegend1\\leagueoflegend1\\leagueoflegend1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7353C1E9-3FBE-4F74-99BA-C68F2E49AC26}|leagueoflegend1\\leagueoflegend1.vcxproj|solutionrelative:leagueoflegend1\\leagueoflegend1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "leagueoflegend1.c",
+              "DocumentMoniker": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\\uC911\uAC04\uACE0\uC0AC \uC5F0\uC2B5\uC7A5\\leagueoflegend1\\leagueoflegend1\\leagueoflegend1.c",
+              "RelativeDocumentMoniker": "leagueoflegend1\\leagueoflegend1.c",
+              "ToolTip": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\\uC911\uAC04\uACE0\uC0AC \uC5F0\uC2B5\uC7A5\\leagueoflegend1\\leagueoflegend1\\leagueoflegend1.c",
+              "RelativeToolTip": "leagueoflegend1\\leagueoflegend1.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-06-16T02:33:28.242Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

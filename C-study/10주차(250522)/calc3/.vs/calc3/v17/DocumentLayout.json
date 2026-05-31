@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\10\uC8FC\uCC28(250522)\\calc3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A86BE517-E18C-4406-93A3-DD77E70B2BB3}|calc3\\calc3.vcxproj|D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\10\uC8FC\uCC28(250522)\\calc3\\calc3\\calc3.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A86BE517-E18C-4406-93A3-DD77E70B2BB3}|calc3\\calc3.vcxproj|solutionrelative:calc3\\calc3.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "calc3.c",
+              "DocumentMoniker": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\10\uC8FC\uCC28(250522)\\calc3\\calc3\\calc3.c",
+              "RelativeDocumentMoniker": "calc3\\calc3.c",
+              "ToolTip": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\10\uC8FC\uCC28(250522)\\calc3\\calc3\\calc3.c",
+              "RelativeToolTip": "calc3\\calc3.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-05-23T02:09:32.017Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

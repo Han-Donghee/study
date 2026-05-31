@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\\uC911\uAC04\uACE0\uC0AC \uC5F0\uC2B5\uC7A5\\midtermstudy_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D19D245-68E0-46E5-BE15-C9E48C79618A}|midtermstudy_1\\midtermstudy_1.vcxproj|D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\\uC911\uAC04\uACE0\uC0AC \uC5F0\uC2B5\uC7A5\\midtermstudy_1\\midtermstudy_1\\midtermstudy_1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3D19D245-68E0-46E5-BE15-C9E48C79618A}|midtermstudy_1\\midtermstudy_1.vcxproj|solutionrelative:midtermstudy_1\\midtermstudy_1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D19D245-68E0-46E5-BE15-C9E48C79618A}|midtermstudy_1\\midtermstudy_1.vcxproj|D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\\uC911\uAC04\uACE0\uC0AC \uC5F0\uC2B5\uC7A5\\midtermstudy_1\\midtermstudy_1\\midtermstudy_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3D19D245-68E0-46E5-BE15-C9E48C79618A}|midtermstudy_1\\midtermstudy_1.vcxproj|solutionrelative:midtermstudy_1\\midtermstudy_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "midtermstudy_1.c",
+              "DocumentMoniker": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\\uC911\uAC04\uACE0\uC0AC \uC5F0\uC2B5\uC7A5\\midtermstudy_1\\midtermstudy_1\\midtermstudy_1.c",
+              "RelativeDocumentMoniker": "midtermstudy_1\\midtermstudy_1.c",
+              "ToolTip": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\\uC911\uAC04\uACE0\uC0AC \uC5F0\uC2B5\uC7A5\\midtermstudy_1\\midtermstudy_1\\midtermstudy_1.c",
+              "RelativeToolTip": "midtermstudy_1\\midtermstudy_1.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-04-05T07:21:17.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "midtermstudy_1.cpp",
+              "DocumentMoniker": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\\uC911\uAC04\uACE0\uC0AC \uC5F0\uC2B5\uC7A5\\midtermstudy_1\\midtermstudy_1\\midtermstudy_1.cpp",
+              "RelativeDocumentMoniker": "midtermstudy_1\\midtermstudy_1.cpp",
+              "ToolTip": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\\uC911\uAC04\uACE0\uC0AC \uC5F0\uC2B5\uC7A5\\midtermstudy_1\\midtermstudy_1\\midtermstudy_1.cpp",
+              "RelativeToolTip": "midtermstudy_1\\midtermstudy_1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-05T07:19:59.527Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

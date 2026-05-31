@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\minimum\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3F0CD6-A16E-4095-B92A-1B7ABEDB722D}|minimum\\minimum.vcxproj|E:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\minimum\\minimum\\minimum.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FF3F0CD6-A16E-4095-B92A-1B7ABEDB722D}|minimum\\minimum.vcxproj|solutionrelative:minimum\\minimum.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "minimum.c",
+              "DocumentMoniker": "E:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\minimum\\minimum\\minimum.c",
+              "RelativeDocumentMoniker": "minimum\\minimum.c",
+              "ToolTip": "E:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\minimum\\minimum\\minimum.c",
+              "RelativeToolTip": "minimum\\minimum.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-09-30T06:48:40.885Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

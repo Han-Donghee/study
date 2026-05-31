@@ -1,0 +1,4 @@
+﻿  c2f_f2c0902.c
+F:\대학교\1학년\컴소과\2학기\C언어(II)\c2f_f2c0902\c2f_f2c0902\c2f_f2c0902.c(48,10): warning C4477: 'scanf' : 서식 문자열 '%d'에 'int *' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'double *'입니다.
+F:\대학교\1학년\컴소과\2학기\C언어(II)\c2f_f2c0902\c2f_f2c0902\c2f_f2c0902.c(54,10): warning C4477: 'scanf' : 서식 문자열 '%d'에 'int *' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'double *'입니다.
+  c2f_f2c0902.vcxproj -> F:\대학교\1학년\컴소과\2학기\C언어(II)\c2f_f2c0902\x64\Debug\c2f_f2c0902.exe

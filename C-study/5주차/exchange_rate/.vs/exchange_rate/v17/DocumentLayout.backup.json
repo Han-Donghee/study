@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\5\uC8FC\uCC28\\exchange_rate\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D95412A2-DE96-47B7-8019-339B973394EB}|exchange_rate.vcxproj|D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\5\uC8FC\uCC28\\exchange_rate\\exchange_rate.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D95412A2-DE96-47B7-8019-339B973394EB}|exchange_rate.vcxproj|solutionrelative:exchange_rate.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "exchange_rate.c",
+              "DocumentMoniker": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\5\uC8FC\uCC28\\exchange_rate\\exchange_rate.c",
+              "RelativeDocumentMoniker": "exchange_rate.c",
+              "ToolTip": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\5\uC8FC\uCC28\\exchange_rate\\exchange_rate.c*",
+              "RelativeToolTip": "exchange_rate.c*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-04-03T01:22:22.604Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

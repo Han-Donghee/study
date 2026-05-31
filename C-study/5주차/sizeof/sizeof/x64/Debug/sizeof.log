@@ -1,0 +1,39 @@
+﻿  sizeof.c
+F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(7,9): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'size_t'입니다.
+      F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(7,9):
+      서식 문자열에서 '%zd'을(를) 사용하는 것이 좋습니다.
+  
+F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(9,9): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'size_t'입니다.
+      F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(9,9):
+      서식 문자열에서 '%zd'을(를) 사용하는 것이 좋습니다.
+  
+F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(10,9): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'size_t'입니다.
+      F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(10,9):
+      서식 문자열에서 '%zd'을(를) 사용하는 것이 좋습니다.
+  
+F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(11,9): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'size_t'입니다.
+      F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(11,9):
+      서식 문자열에서 '%zd'을(를) 사용하는 것이 좋습니다.
+  
+F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(12,9): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'size_t'입니다.
+      F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(12,9):
+      서식 문자열에서 '%zd'을(를) 사용하는 것이 좋습니다.
+  
+F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(13,9): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'size_t'입니다.
+      F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(13,9):
+      서식 문자열에서 '%zd'을(를) 사용하는 것이 좋습니다.
+  
+F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(14,9): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'size_t'입니다.
+      F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(14,9):
+      서식 문자열에서 '%zd'을(를) 사용하는 것이 좋습니다.
+  
+F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(15,55): warning C4215: 비표준 확장이 사용됨: long float입니다.
+F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(15,9): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'size_t'입니다.
+      F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(15,9):
+      서식 문자열에서 '%zd'을(를) 사용하는 것이 좋습니다.
+  
+F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(16,9): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'size_t'입니다.
+      F:\대학교\1학년\컴소과\C언어\5주차\sizeof\sizeof.c(16,9):
+      서식 문자열에서 '%zd'을(를) 사용하는 것이 좋습니다.
+  
+  sizeof.vcxproj -> F:\대학교\1학년\컴소과\C언어\5주차\sizeof\x64\Debug\sizeof.exe

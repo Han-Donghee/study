@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\\uB300\uD559\uAD50\\1\uD559\uB144\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\\uAE30\uB9D0\\password\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1647EB67-FA47-4A24-A928-617A4169610E}|password\\password.vcxproj|F:\\\uB300\uD559\uAD50\\1\uD559\uB144\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\\uAE30\uB9D0\\password\\password\\password.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1647EB67-FA47-4A24-A928-617A4169610E}|password\\password.vcxproj|solutionrelative:password\\password.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "password.c",
+              "DocumentMoniker": "F:\\\uB300\uD559\uAD50\\1\uD559\uB144\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\\uAE30\uB9D0\\password\\password\\password.c",
+              "RelativeDocumentMoniker": "password\\password.c",
+              "ToolTip": "F:\\\uB300\uD559\uAD50\\1\uD559\uB144\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\\uAE30\uB9D0\\password\\password\\password.c",
+              "RelativeToolTip": "password\\password.c",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-11-11T07:06:34.486Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

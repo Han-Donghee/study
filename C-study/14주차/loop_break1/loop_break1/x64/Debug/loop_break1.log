@@ -1,0 +1,3 @@
+﻿  loop_break1.c
+F:\대학교\1학년\컴소과\C언어\14주차\loop_break1\loop_break1.c(10,18): warning C4244: '+=': 'double'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  loop_break1.vcxproj -> F:\대학교\1학년\컴소과\C언어\14주차\loop_break1\x64\Debug\loop_break1.exe

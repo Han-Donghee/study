@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\12\uC8FC\uCC28(250605)\\germ1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B288E0F-F4E9-405D-B27B-5FC79F3BE0A6}|germ1\\germ1.vcxproj|D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\12\uC8FC\uCC28(250605)\\germ1\\germ1\\germ1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1B288E0F-F4E9-405D-B27B-5FC79F3BE0A6}|germ1\\germ1.vcxproj|solutionrelative:germ1\\germ1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "germ1.c",
+              "DocumentMoniker": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\12\uC8FC\uCC28(250605)\\germ1\\germ1\\germ1.c",
+              "RelativeDocumentMoniker": "germ1\\germ1.c",
+              "ToolTip": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\C\uC5B8\uC5B4\\12\uC8FC\uCC28(250605)\\germ1\\germ1\\germ1.c",
+              "RelativeToolTip": "germ1\\germ1.c",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-06-06T04:53:03.101Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

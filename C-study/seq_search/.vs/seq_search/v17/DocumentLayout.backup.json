@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\\uB300\uD559\uAD50\\1\uD559\uB144\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\seq_search\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2107EA8-F825-4F1C-B03C-706051F140C8}|seq_search\\seq_search.vcxproj|F:\\\uB300\uD559\uAD50\\1\uD559\uB144\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\seq_search\\seq_search\\seq_search.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C2107EA8-F825-4F1C-B03C-706051F140C8}|seq_search\\seq_search.vcxproj|solutionrelative:seq_search\\seq_search.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "seq_search.c",
+              "DocumentMoniker": "F:\\\uB300\uD559\uAD50\\1\uD559\uB144\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\seq_search\\seq_search\\seq_search.c",
+              "RelativeDocumentMoniker": "seq_search\\seq_search.c",
+              "ToolTip": "F:\\\uB300\uD559\uAD50\\1\uD559\uB144\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\seq_search\\seq_search\\seq_search.c",
+              "RelativeToolTip": "seq_search\\seq_search.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-10-14T05:53:54.297Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

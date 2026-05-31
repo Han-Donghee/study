@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\reservation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90CD22FE-7EA6-43E0-9F27-41FB09113E43}|reservation\\reservation.vcxproj|D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\reservation\\reservation\\reservation.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{90CD22FE-7EA6-43E0-9F27-41FB09113E43}|reservation\\reservation.vcxproj|solutionrelative:reservation\\reservation.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "reservation.c",
+              "DocumentMoniker": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\reservation\\reservation\\reservation.c",
+              "RelativeDocumentMoniker": "reservation\\reservation.c",
+              "ToolTip": "D:\\\uB300\uD559\uAD50\\1\uD559\uB144\\\uCEF4\uC18C\uACFC\\2\uD559\uAE30\\C\uC5B8\uC5B4(II)\\reservation\\reservation\\reservation.c",
+              "RelativeToolTip": "reservation\\reservation.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-09-30T06:23:48.225Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
